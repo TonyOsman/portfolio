@@ -1,16 +1,7 @@
-# Portfolio
+# Tony Osman
 
-Personal portfolio website built with React, TypeScript, and Tailwind CSS.
+Personal engineering portfolio built with HTML, CSS, JavaScript and Vite.
 
-## Getting Started
+Run `npm ci` and `npm run dev` for local development. Build with `npm run build` and serve the resulting `dist` directory. Use `npm run preview` to test the production build locally.
 
-```bash
-npm install
-npm run dev
-```
-
-## Build
-
-```bash
-npm run build
-```
+Edit the career timeline and selected projects in `app.js`. The portrait, typefaces and font licenses are in `public/`.

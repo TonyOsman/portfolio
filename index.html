@@ -1,24 +1,52 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23000'/%3E%3Ctext x='32' y='42' font-family='Inter Tight, Inter, sans-serif' font-size='22' font-weight='700' text-anchor='middle' fill='%23fff'%3ETKO%3C/text%3E%3C/svg%3E" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tony K. Osman — Backend Engineer</title>
-    <meta name="description" content="Tony K. Osman — Backend Engineer working on distributed systems, cloud platforms, and enterprise integrations at Oracle.">
-    <meta name="author" content="Tony K. Osman" />
-    <meta property="og:type" content="website" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-    <meta property="og:title" content="Tony K. Osman — Backend Engineer">
-    <meta name="twitter:title" content="Tony K. Osman — Backend Engineer">
-    <meta property="og:description" content="Tony K. Osman — Backend Engineer working on distributed systems, cloud platforms, and enterprise integrations at Oracle.">
-    <meta name="twitter:description" content="Tony K. Osman — Backend Engineer working on distributed systems, cloud platforms, and enterprise integrations at Oracle.">
-    <meta name="twitter:card" content="summary_large_image">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tony Osman — Backend Engineer</title>
+<meta name="description" content="Tony Osman, backend engineer in São Paulo. Experience, selected software projects and contact.">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Tony Osman — Backend Engineer">
+<meta property="og:type" content="website">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<clipPath id="cut" clipPathUnits="objectBoundingBox"><path transform="scale(.00089127 .00071326)" d="M0 1402 L9 1040 Q10 1010 38 994 Q70 955 201 911 L175 757 Q159 637 207 627 L282 620 292 577 285 530 294 475 278 428 310 358 338 304 Q315 132 485 95 Q598 58 716 135 Q805 187 828 288 L853 404 848 475 Q884 507 848 577 Q828 626 782 621 L757 708 Q896 756 895 821 L840 1037 Q1078 1183 1110 1305 L1122 1402H0Z"/></clipPath>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</defs></svg>
+<header><a class="logo" href="#home" aria-label="Tony Osman home">TO<span>.</span></a>
+<nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<a class="talk" href="mailto:osmanetoni@gmail.com">Let’s talk <svg><use href="#arrow"/></svg></a></header>
+<main>
+<section id="home">
+<h1>TONY OSMAN</h1>
+<div class="photo"><img src="/portrait.png" alt="Illustrated portrait of Tony Osman" fetchpriority="high">
+<svg class="mark" viewBox="0 0 600 450" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round">
+<path d="M435 37C325 -2 10 220 31 336C57 484 616 184 558 74C514 -12 130 126 26 315C-52 459 414 295 539 138" stroke-width="6"/>
+<path d="M347 45C202 95 -28 306 49 364C149 438 576 196 563 92C552 9 315 70 192 160" stroke-width="2.5"/></g></svg>
+</div>
+<div class="role"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0V40M0 20H40M6 6L34 34M6 34L34 6" stroke="currentColor" stroke-width="6"/></svg>Backend Engineer<br><span>Cloud &amp; Data Platforms</span></div>
+<div class="location"><span class="dot"></span> São Paulo, BR<br><time></time></div>
+<div class="sign" aria-hidden="true">Tony Osman<svg viewBox="0 0 310 41"><path d="M4 36Q95 5 303 5Q111 14 65 39" fill="none" stroke="currentColor" stroke-width="3"/></svg></div>
+<a class="scroll" href="#experience"><i><svg><use href="#arrow"/></svg></i>Scroll to explore</a>
+<div class="social"><a href="https://github.com/TonyOsman">GitHub <svg><use href="#arrow"/></svg></a><a href="https://www.linkedin.com/in/tony-osman">LinkedIn <svg><use href="#arrow"/></svg></a></div>
+</section>
+<section id="experience" class="block">
+<div class="label">01 / Experience</div>
+<h2>My journey<span>.</span></h2>
+<div id="jobs"></div>
+</section>
+<section id="projects" class="block">
+<div class="label">02 / Projects</div>
+<h2>Selected work<span>.</span></h2>
+<div id="work"></div>
+</section>
+<section id="contact" class="block">
+<div class="label">03 / Contact</div>
+<h2>Let’s talk.</h2>
+<a href="mailto:osmanetoni@gmail.com">osmanetoni@gmail.com ↗</a>
+<footer><a href="https://www.linkedin.com/in/tony-osman">LinkedIn ↗</a><a href="https://github.com/TonyOsman">GitHub ↗</a><a href="#home">Back to top ↑</a></footer>
+</section>
+</main>
+<script type="module" src="/app.js"></script>
+</body></html>
